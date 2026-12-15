@@ -395,6 +395,7 @@ img, svg { display: block; }
 }
 .mono.cat-ai { background: linear-gradient(145deg, #7c3aed, #4c1d95); }
 .mono.cat-marketing { background: linear-gradient(145deg, #0ea5e9, #0369a1); }
+.mono.cat-chat { background: linear-gradient(145deg, #14b8a6, #0f766e); }
 .mono.cat-nocode { background: linear-gradient(145deg, #059669, #065f46); }
 .mono.cat-creator { background: linear-gradient(145deg, #f97316, #c2410c); }
 .mono.cat-courses { background: linear-gradient(145deg, #db2777, #9d174d); }

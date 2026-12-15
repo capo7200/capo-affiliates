@@ -6,6 +6,7 @@
   var CATEGORY_CLASS = {
     "AI Tools": "cat-ai",
     "Marketing & Email": "cat-marketing",
+    "Chat & Support": "cat-chat",
     "No-Code & Web": "cat-nocode",
     "Creator & Video": "cat-creator",
     "Courses & Community": "cat-courses",

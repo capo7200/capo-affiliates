@@ -1,6 +1,6 @@
 # CapoAffiliates
 
-A static, dependency-free directory of 26 verified high-commission SaaS affiliate programs —
+A static, dependency-free directory of 34 verified high-commission SaaS affiliate programs —
 commission rate, cookie window, tracking network, and payout terms read from each vendor's own
 affiliate terms.
 
@@ -21,7 +21,7 @@ data/programs.js    generated from the JSON — the page loads this
 ## Editing the listings
 
 1. Edit `data/programs.json`.
-2. Regenerate `data/programs.js` from it (the page ships a `<script>` copy so it also works
+2. Regenerate `data/programs.js` from it (`python3 build.py`; the page ships a `<script>` copy so it also works
    from `file://`, where `fetch('data/programs.json')` is blocked).
 3. Commit and push to `main`; GitHub Pages rebuilds the site automatically.
 
