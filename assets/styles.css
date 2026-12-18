@@ -400,6 +400,7 @@ img, svg { display: block; }
 .mono.cat-creator { background: linear-gradient(145deg, #f97316, #c2410c); }
 .mono.cat-courses { background: linear-gradient(145deg, #db2777, #9d174d); }
 .mono.cat-seo { background: linear-gradient(145deg, #475569, #1e293b); }
+.mono.cat-crm { background: linear-gradient(145deg, #4f46e5, #312e81); }
 
 .card-id { min-width: 0; flex: 1; }
 .card-name {

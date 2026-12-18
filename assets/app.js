@@ -10,7 +10,8 @@
     "No-Code & Web": "cat-nocode",
     "Creator & Video": "cat-creator",
     "Courses & Community": "cat-courses",
-    "SEO": "cat-seo"
+    "SEO": "cat-seo",
+    "Productivity & CRM": "cat-crm"
   };
 
   var state = { category: "All", q: "", recurringOnly: false, sort: "rank" };
