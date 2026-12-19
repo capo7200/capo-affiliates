@@ -1,6 +1,6 @@
 # CapoAffiliates
 
-A static, dependency-free directory of 59 verified high-commission SaaS affiliate programs —
+A static, dependency-free directory of 68 verified high-commission SaaS affiliate programs —
 commission rate, cookie window, tracking network, and payout terms read from each vendor's own
 affiliate terms.
 
