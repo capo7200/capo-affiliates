@@ -3,7 +3,7 @@
     "siteName": "CapoAffiliates",
     "tagline": "Verified high-commission SaaS affiliate programs",
     "lastVerified": "2026-12-24",
-    "count": 101,
+    "count": 102,
     "methodology": "Every listing is read from the vendor's own affiliate page or affiliate terms. We publish only figures the vendor states, mark anything unpublished as \"Check terms\", and re-check each program before featuring it. Terms change without notice — confirm on the official page before you apply."
   },
   "programs": [
@@ -2026,6 +2026,26 @@
       "verified": "2026-12-24",
       "featured": false,
       "rank": 101
+    },
+    {
+      "id": "nectar-ai",
+      "name": "Nectar AI",
+      "tagline": "AI companion and creative platform for custom AI characters, interactive roleplay chat, and AI image and video generation (adult/NSFW content).",
+      "category": "AI Tools",
+      "commission": "40% lifetime (or up to $60 CPA)",
+      "commissionType": "Recurring",
+      "ratePercent": 40,
+      "commissionDetail": "40% lifetime revenue share (RevShare) on every payment from referred users — the page lists 'Lifetime commissions on every payment'. An alternative CPA model pays up to $60 per qualified subscription (top rates reserved for top geos and quality affiliates). Affiliates can switch between RevShare and CPA at any time or run both at once.",
+      "cookie": "Check terms",
+      "platform": "Everflow",
+      "payout": "Monthly once the minimum payout threshold is reached — threshold, schedule and methods are not published on the page and are confirmed by the affiliate manager on approval (program team states $100 minimum, Net 30, via PayPal, Wise/wire transfer or USDC on Arbitrum)",
+      "requirements": "Apply via the Apply now button → nectar.everflowclient.io/affiliate/signup/?q=M5FTCF; every application is reviewed, and approved affiliates get tracking links, a dashboard and marketing materials. Traffic: social media, content sites, PPC, email marketing, Reddit, Discord and Telegram are accepted (adult traffic welcome); incentivized traffic, bots and fraudulent sources are not accepted. Attribution is last-touch at sign-up — a user who clicks your link and creates an account is credited to you even if they subscribe later in another session.",
+      "notes": "Nectar AI is an AI companion/roleplay platform built around NSFW and adult content (the site markets an 'NSFW AI Generator' and 'AI Boyfriend', and the affiliate page welcomes adult traffic) — relevant for publishers deciding where it fits. The official page confirms 40% lifetime RevShare and a CPA option up to $60, but publishes no cookie window and no payout minimum; the program team's application email states a 90-day cookie window, Everflow tracking, worldwide traffic eligibility and $100 minimum Net 30 payouts via PayPal, Wise/wire or USDC on Arbitrum. The Everflow sign-up domain (nectar.everflowclient.io) is the page's own Apply link. Figures such as '3m+ active users', '500k+ messages daily' and 'High EPC' are the vendor's own marketing claims, not independently verified.",
+      "applyUrl": "https://nectar.everflowclient.io/affiliate/signup/?q=M5FTCF",
+      "sourceUrl": "https://nectar.ai/affiliate",
+      "verified": "2026-12-24",
+      "featured": false,
+      "rank": 102
     }
   ]
 }
