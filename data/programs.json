@@ -2,8 +2,8 @@
   "meta": {
     "siteName": "CapoAffiliates",
     "tagline": "Verified high-commission SaaS affiliate programs",
-    "lastVerified": "2026-12-23",
-    "count": 98,
+    "lastVerified": "2026-12-24",
+    "count": 101,
     "methodology": "Every listing is read from the vendor's own affiliate page or affiliate terms. We publish only figures the vendor states, mark anything unpublished as \"Check terms\", and re-check each program before featuring it. Terms change without notice — confirm on the official page before you apply."
   },
   "programs": [
@@ -1966,6 +1966,66 @@
       "verified": "2026-12-23",
       "featured": false,
       "rank": 98
+    },
+    {
+      "id": "gorgias",
+      "name": "Gorgias",
+      "tagline": "AI-powered ecommerce helpdesk that unifies customer support tickets, live chat and automation across email, SMS and social for online stores.",
+      "category": "Chat & Support",
+      "commission": "20–40% for 24 months (tiered)",
+      "commissionType": "Recurring",
+      "ratePercent": 40,
+      "commissionDetail": "Tiered recurring commission on payments from referred customers for the first two years: Coral (fewer than 5 referred customers) 20%, Gold (5–19) 22%, Platinum (20–100) 25%, Diamond (100+) 40%. The referred customer must stay an active subscriber to keep earning. The Referral Agreement (§2.1) points to a Schedule 1 rate table that is not published on the HTML terms page, so the rates above come from the affiliate page FAQ.",
+      "cookie": "Check terms",
+      "platform": "PartnerStack",
+      "payout": "Quarterly via PartnerStack, in USD — paid within 30 days of the end of the calendar quarter in which Gorgias receives the customer's payment (first month of each new quarter)",
+      "requirements": "Apply at dash.partnerstack.com/application?company=gorgias&group=affiliates (also linked as Apply now on gorgias.com/affiliate-program). Open to publishers, review sites, creators, newsletters and podcasts; applications are reviewed and approved. Banned: affiliate links in any form of branded advertising, coupon sites, look-alike domains, self-referral, referring existing Gorgias customers and referrals by Gorgias employees. Up to 100 custom links. A Qualified Customer must not be a current or previous customer and must not have shown prior purchasing intent. §2.10: no lead within 60 days of approval can mean removal from the program; a referral that does not purchase within 6 months is not paid; no leads for 12 months may forfeit earlier commissions (90-day reactivation clause). The agreement auto-renews for 12 months. Contact: affiliates@gorgias.com.",
+      "notes": "The affiliate page FAQ shows 20–40% for 2 years, but the Referral Agreement (last revised 2025-09-30) refers to a Schedule 1 rate table not published in the HTML terms, and a third-party dataset (AffiliateDataset, 2026-07-31) lists 10% indefinitely from the PartnerStack marketplace — confirm the actual rate in the PartnerStack dashboard after joining. No cookie or attribution window is published on the affiliate page, the agreement or the PartnerStack listing, so the card reads Check terms. The page calls it an Affiliate Program while the agreement is a Referral Agreement (which also mentions an Agency Partner Program Guide).",
+      "applyUrl": "https://dash.partnerstack.com/application?company=gorgias&group=affiliates",
+      "sourceUrl": "https://www.gorgias.com/affiliate-program",
+      "verified": "2026-12-24",
+      "featured": false,
+      "rank": 99
+    },
+    {
+      "id": "databox",
+      "name": "Databox",
+      "tagline": "Business intelligence and analytics platform that connects 130+ tools, spreadsheets, databases and APIs to build dashboards, reports and KPI tracking for growing businesses.",
+      "category": "Productivity & CRM",
+      "commission": "20% for 12 months",
+      "commissionType": "Recurring",
+      "ratePercent": 20,
+      "commissionDetail": "20% recurring commission on each referred customer's purchased subscription for the first 12 months of their subscription — paid each month for as long as they remain a paying customer. Upgrades and additional purchases made within those first 12 months also earn 20% (terms §6); commission stops if the customer cancels.",
+      "cookie": "90 days",
+      "platform": "FirstPromoter (also listed on PartnerStack)",
+      "payout": "Monthly via PayPal (USD); no monthly cap. A valid PayPal account is required and payment must be claimed within 60 days of the payout date",
+      "requirements": "Free to join, no minimum follower count, instant approval. Apply at databox.com/affiliate-program → databox.firstpromoter.com/?camp_id=1751 (the page's PartnerStack marketplace link returned 404 on 2026-12-24; the page's Apply link goes to FirstPromoter). Banned: bidding on Databox brand keywords or trademarks (including variants and typos) in paid search, using the Databox trademark in display URLs, headlines or ad copy, direct-linking to Databox URLs, cookie stuffing, posting discounts or coupons with 'sale/discount/coupon/percent off' wording, self-referral (own or employer company) and spam or deceptive marketing. Paid ads need a separate approved-keyword request form. Contact: affiliates@databox.com.",
+      "notes": "The affiliate page and policy (last revised 2025-10-17, effective 2025-10-24) both state 20% for 12 months and a 90-day cookie window. The page's PartnerStack marketplace link was 404 when checked — the confirmed sign-up route is FirstPromoter. Figures on the page such as 'average subscription $400/mo', 'top affiliates $20,000/year' and '$300,000+ paid out' are the vendor's own marketing claims, not verified numbers.",
+      "applyUrl": "https://databox.firstpromoter.com/?camp_id=1751",
+      "sourceUrl": "https://databox.com/affiliate-program",
+      "verified": "2026-12-24",
+      "featured": false,
+      "rank": 100
+    },
+    {
+      "id": "bannerbear",
+      "name": "Bannerbear",
+      "tagline": "Automated image, video and PDF generation API that lets businesses and no-code users create custom marketing visuals, banners and social posts at scale from templates.",
+      "category": "No-Code & Web",
+      "commission": "30% lifetime",
+      "commissionType": "Recurring",
+      "ratePercent": 30,
+      "commissionDetail": "30% monthly recurring commission on every customer who signs up through your affiliate link, for as long as their Bannerbear account stays active — no end date or month limit is stated.",
+      "cookie": "Check terms",
+      "platform": "Rewardful",
+      "payout": "Check terms (minimum payout, schedule and method are not published — see the Rewardful dashboard)",
+      "requirements": "Open to anyone (no review or approval wording on the page) — apply via bannerbear.com/affiliate/ → bannerbear.getrewardful.com. Banned: running Google Ads on any keyword (brand or non-brand — Google Ads traffic is not tracked), cookie stuffing or malicious activity, and using referral links in spam email; violations can end the partnership without notice. Contact: support@bannerbear.com.",
+      "notes": "The affiliate page clearly states 30% for as long as the customer's account is active, but no cookie or attribution window is published on the affiliate page or help docs, and payout minimum, schedule and method are not disclosed, so the card reads Check terms. The Rewardful sign-up page (bannerbear.getrewardful.com) was blocked by Cloudflare (403) when checked — confirm terms after signing up. Google Ads is banned for all keywords, which is stricter than most programs in the directory.",
+      "applyUrl": "https://bannerbear.getrewardful.com/",
+      "sourceUrl": "https://www.bannerbear.com/affiliate/",
+      "verified": "2026-12-24",
+      "featured": false,
+      "rank": 101
     }
   ]
 }
